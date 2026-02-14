@@ -1,4 +1,4 @@
-import React from 'react'
+
 import searchs from "../assets/img/search.svg"
 import ghiff from "../assets/img/ghif.svg"
 import { useSearch } from '../store/useSearch'

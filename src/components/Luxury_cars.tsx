@@ -1,4 +1,4 @@
-import React from "react";
+
 import mainCar from "../assets/img/main_car.png"
 
 const Luxury_cars = () => {

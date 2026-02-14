@@ -1,4 +1,4 @@
-import React from "react";
+
 import bannerCar from "../assets/img/banner_car_image-B9uXTQkB.png"
 import { motion } from "motion/react";
 const Banner = () => {

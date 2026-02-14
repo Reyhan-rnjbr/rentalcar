@@ -6,7 +6,7 @@ import { RouterProvider } from "react-router/dom";
 import Home from "./pages/Home";
 // import Mybooking from "./pages/MyBooking";
 import Cars from "./pages/Cars";
-import MyBooking from "./pages/Mybooking";
+import MyBooking from "./pages/MyBooking";
 
 
 const router = createBrowserRouter([

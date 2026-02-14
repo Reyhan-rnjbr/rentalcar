@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import headerHamber from "../assets/img/hamburger.svg";
 import headerIcon from "../assets/img/logo.svg";
 import { clsx } from "clsx";
@@ -105,8 +105,10 @@ const Header = () => {
             }} className="bg-[#2563eb] rounded-lg text-white px-8 py-2">
           Login
         </button>
+        {isOpenLogin && <Login />}
       </div>
     </header>
+    
   );
 };
 

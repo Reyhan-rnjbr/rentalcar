@@ -1,4 +1,4 @@
-import React from "react";
+
 import logoFooter from "../assets/img/logo.svg";
 import { motion } from "motion/react";
 const Footer = () => {

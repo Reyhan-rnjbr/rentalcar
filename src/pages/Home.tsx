@@ -1,10 +1,10 @@
-import React from "react";
+;
 import Header from "../components/Header";
-import Carts from "../components/carts";
+
 import Banner from "../components/Banner";
-import Customers from "../components/Customers";
-import Subscribe from "../components/Subscribe";
-import PreFooter from "../components/PreFooter";
+
+
+
 import Footer from "../components/Footer";
 import Login from "../components/Login";
 import Luxury_cars from "../components/Luxury_cars";
